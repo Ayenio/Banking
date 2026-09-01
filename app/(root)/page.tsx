@@ -3,10 +3,11 @@ import react from 'react'
 
 import HeaderBox from '@/components/HeaderBox'
 import TotalBalanceBox from '@/components/TotalBalanceBox'
+import Rightsidebar from '@/components/Rightsidebar';
 
 const Home = () => {
 
-const  loggedin = {firstName: 'olumide'};
+const  loggedin = {firstName: 'Olumide' , lastName: 'Ayeni', email: 'olumide.ayeni@example.com'};
 
   return (
   <section className="home">
@@ -28,7 +29,16 @@ const  loggedin = {firstName: 'olumide'};
 />
 
 </header>
+
+RECENT TRANSACTIONS
     </div>
+    
+    <Rightsidebar
+    user = {loggedin}
+    transactions = {[]}
+    banks = {[]}
+    />
+
   </section>
   )
 }
