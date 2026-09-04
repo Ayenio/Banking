@@ -1,5 +1,3 @@
-import react from 'react'
-
 
 import HeaderBox from '@/components/HeaderBox'
 import TotalBalanceBox from '@/components/TotalBalanceBox'
@@ -36,7 +34,7 @@ RECENT TRANSACTIONS
     <Rightsidebar
     user = {loggedin}
     transactions = {[]}
-    banks = {[]}
+    banks = {[{currentBalance: 1250.35}, {currentBalance: 2500.70}]}
     />
 
   </section>

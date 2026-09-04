@@ -49,8 +49,8 @@
                         </h1>
                     </Link>
                             <div className='mobilenav-sheet'>
-                                        <SheetClose asChild>
-                                            <nav className='flex h-full flex-col gap-6 pt-16'>
+                                                        <SheetClose asChild>
+                                                            <nav className='flex h-full flex-col gap-6 pt-16'>
                                     {sidebarLinks.map((item) => {
                         const isActive =pathname === item.route || pathname.startsWith(`${item.route}/`);
 
@@ -88,8 +88,7 @@
                                         {item.label}
                                 
                                     </p>
-                                </Link>
-                    
+                                    </Link>
                             </SheetClose>
     );
                     })} 
